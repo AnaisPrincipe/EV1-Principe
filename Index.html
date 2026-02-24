@@ -1,14 +1,120 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <meta charset='utf-8'>
-    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
-    <title>Page Title</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
-    <script src='main.js'></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Movie</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <script src="main.js" defer></script>
 </head>
+
 <body>
-    
+
+<header class="header">
+    <div class="container header-content">
+        <img src="asset/img/logo.svg" alt="Logo">
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Películas</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">Programas de TV</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container main-layout">
+
+    <section class="featured">
+        <img src="asset/img/robo_perfecto.jpg" alt="El robo perfecto">
+
+        <div class="featured-info">
+            <h2>El robo perfecto: Pantera</h2>
+
+            <p>
+                Donnie persigue a Big Nick hasta Niza, Francia, donde planea
+                un robo espectacular con una banda europea. La mafia italiana
+                interviene exigiendo la devolución de un diamante robado.
+            </p>
+
+            <div class="details">
+                <p><strong>Estreno:</strong> Enero 2025</p>
+                <p><strong>Director:</strong> Christian Gudegast</p>
+                <p><strong>Duración:</strong> 2h 10min</p>
+            </div>
+        </div>
+    </section>
+
+    <aside class="sidebar">
+
+        <div class="widget">
+            <h3>Las más taquilleras</h3>
+            <p>Películas con mayor venta de entradas a nivel mundial.</p>
+        </div>
+
+        <div class="widget">
+            <h3>Actores más populares</h3>
+            <p>Actores con más reconocimiento internacional.</p>
+        </div>
+
+        <div class="widget highlight">
+            <h3>Noticias sobre películas</h3>
+            <p>Descubre próximos estrenos, novedades y más.</p>
+        </div>
+
+        <div class="trailer">
+            <h3>Explora tráilers</h3>
+            <img src="asset/img/Youtube.png" alt="YouTube">
+        </div>
+
+    </aside>
+
+</main>
+
+<section class="container most-viewed">
+    <h2>Los más vistos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="asset/img/dogman.jpg" alt="Dogman">
+            <div class="card-info">
+                <p><strong>Estreno:</strong> 2025</p>
+                <p><strong>Duración:</strong> 2h 20min</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="asset/img/looneytunes.jpg" alt="Looney Tunes">
+            <div class="card-info">
+                <p><strong>Estreno:</strong> 2024</p>
+                <p><strong>Duración:</strong> 1h 50min</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="asset/img/incognito.jpg" alt="Incognito">
+            <div class="card-info">
+                <p><strong>Estreno:</strong> 2024</p>
+                <p><strong>Duración:</strong> 2h 10min</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="asset/img/unodeesosdias.jpg" alt="Uno de esos días">
+            <div class="card-info">
+                <p><strong>Estreno:</strong> 2024</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>Retro Movie - Todos los derechos reservados</p>
+</footer>
+
 </body>
 </html>
